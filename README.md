@@ -1,5 +1,7 @@
 # Concavity of the entropy of determinantal measures on two points
 
+Zenodo: [doi:10.5281/zenodo.24069876](https://doi.org/10.5281/zenodo.24069876) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (source [paper/main.tex](paper/main.tex)).
